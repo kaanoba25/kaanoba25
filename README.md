@@ -17,4 +17,3 @@ I build backend systems, design business logic, and architect scalable APIs with
 
 Sometimes an idea gets stuck in my head, and I just can't call it a night. On those late hours, you'll often find me wandering around different languages—whether it's wrestling with **Rust**, tinkering with **C++**, or revisiting **PHP**. I just love seeing how different ecosystems approach the same problem. 
 
-At the end of the day, I'm just a developer who enjoys building cool stuff, figuring out how things work under the hood, and finding simple, solid solutions to complex problems.
