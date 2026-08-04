@@ -13,8 +13,8 @@ I build backend systems, design business logic, and architect scalable APIs with
 
 ---
 
-### 💭 Beyond the Core
+### 🌙 When I Can't Sleep...
 
-Programming for me isn't just a career—it's a constant itch to figure out how things work under the hood. On sleepless nights when technical ideas keep me awake, I find myself diving into different ecosystems like **Rust**, **C++**, or **PHP** to explore alternative paradigms, benchmark performance, or simply solve problems from a fresh perspective. 
+Sometimes an idea gets stuck in my head, and I just can't call it a night. On those late hours, you'll often find me wandering around different languages—whether it's wrestling with **Rust**, tinkering with **C++**, or revisiting **PHP**. I just love seeing how different ecosystems approach the same problem. 
 
-I believe in using the right tool for the job while building clean, independent, and resilient software.
+At the end of the day, I'm just a developer who enjoys building cool stuff, figuring out how things work under the hood, and finding simple, solid solutions to complex problems.
