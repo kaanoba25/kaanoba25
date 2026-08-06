@@ -1,18 +1,8 @@
 # Kaan Oba
 
 Yazılımda daha çok sistem programlama, backend mimarileri ve ağ protokolleri üzerine araştırmalar yapıyor ve denemeler yapıyorım. 
+
 ---
-
-
-## Teknolojiler ve Mimari Tercihler
-
-- **Ürün / Web Mimarisi:**
-  - **API & Backend:** Go / Node.js
-  - **Frontend:** HTMX / Next.js
-- **Odak:** Sistem Programlama, POSIX Sockets, Concurrency, Linux/Kernel Mantığı
-- **Ortam:** Linux (Mint / XFCE), Terminal / Bash
-
-
 
 ## Gelecek Projelerim (Open source)
 
