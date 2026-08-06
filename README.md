@@ -15,3 +15,5 @@ I build backend systems, design business logic, and architect scalable APIs with
 
 - A mini kernel project in C for the x86 architecture that handles screen output and memory management.
 - HTTP/TCP Server (Rust)
+- kkblog using a Golang REST API and a Next.js (app router) + Tailwind frontend.
+- Key-Value Database Engine (Mini "Redis")
