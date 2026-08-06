@@ -17,3 +17,4 @@ I build backend systems, design business logic, and architect scalable APIs with
 - Building a "Lightweight HTTP/1.1 Server" (HTTP Web Server) 
 - kkblog using a Golang REST API and a Next.js (app router) + Tailwind frontend.
 - Key-Value Database Engine (Mini "Redis")
+- 2D Real-Time Arena Game with Node.js
